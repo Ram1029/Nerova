@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"4": "nerova:item/creatures/neirana/neirana_pattern_a"
+		"4": "nerova:item/creatures/neirana/neirana_pattern_a_bite"
 	},
 	"elements": [
 		{
