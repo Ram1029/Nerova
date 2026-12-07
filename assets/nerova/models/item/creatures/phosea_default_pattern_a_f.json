@@ -1,0 +1,6 @@
+{
+    "parent": "nerova:item/creatures/phosea/phosea_default",
+    "textures": {
+        "0": "nerova:item/creatures/phosea/phosea_pattern_a_f"
+    }
+}

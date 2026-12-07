@@ -1,0 +1,6 @@
+{
+    "parent": "nerova:item/creatures/overburner/overburner_default",
+    "textures": {
+        "0": "nerova:item/creatures/overburner/overburner_pattern_a_f"
+    }
+}

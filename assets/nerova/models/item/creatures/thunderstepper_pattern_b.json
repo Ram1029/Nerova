@@ -1,0 +1,6 @@
+{
+    "parent": "nerova:item/creatures/thunderstepper/thunderstepper_default",
+    "textures": {
+        "0": "nerova:item/creatures/thunderstepper/thunderstepper_pattern_b"
+    }
+}
