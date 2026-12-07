@@ -4,7 +4,7 @@
 	"texture_size": [64, 64],
 	"textures": {
 		"1": "nerova:item/creatures/overburner/overburner_pattern_a",
-		"particle": "nerova:overburner_pattern_a_F"
+		"particle": "nerova:item/creatures/overburner/overburner_pattern_a"
 	},
 	"elements": [
 		{

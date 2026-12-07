@@ -3,8 +3,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [64, 64],
 	"textures": {
-		"1": "nerova:item/creatures/overburner/overburner_pattern_a_f",
-		"particle": "nerova:item/creatures/overburner/overburner_pattern_a_f"
+		"1": "nerova:item/creatures/overburner/overburner_pattern_a",
+		"particle": "nerova:item/creatures/overburner/overburner_pattern_a"
 	},
 	"elements": [
 		{
