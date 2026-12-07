@@ -6,8 +6,7 @@
       "y": 270
     },
     "facing=east,in_wall=false,open=true": {
-      "model": "minecraft:block/crimson_fence_gate_open",
-      "uvlock": true,
+      "model": "minecraft:block/jungle_lower_layer",
       "y": 270
     },
     "facing=east,in_wall=true,open=false": {
@@ -27,7 +26,6 @@
     },
     "facing=north,in_wall=false,open=true": {
       "model": "minecraft:block/jungle_lower_layer",
-      "uvlock": true,
       "y": 180
     },
     "facing=north,in_wall=true,open=false": {
@@ -45,8 +43,7 @@
       "uvlock": true
     },
     "facing=south,in_wall=false,open=true": {
-      "model": "minecraft:block/jungle_lower_layer",
-      "uvlock": true
+      "model": "minecraft:block/jungle_lower_layer"
     },
     "facing=south,in_wall=true,open=false": {
       "model": "minecraft:block/crimson_fence_gate_wall",
@@ -63,7 +60,6 @@
     },
     "facing=west,in_wall=false,open=true": {
       "model": "minecraft:block/jungle_lower_layer",
-      "uvlock": true,
       "y": 90
     },
     "facing=west,in_wall=true,open=false": {
