@@ -27,9 +27,7 @@
 	},
 	"neirana.call":{
 		"sounds":[
-			"nerova:neirana_call0",
-			"nerova:neirana_call1",
-			"nerova:neirana_call2"
+			"nerova:neirana_call"
 		]
 	},
 	"neirana.aggresive_call":{
