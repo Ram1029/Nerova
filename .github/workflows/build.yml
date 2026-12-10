@@ -1,0 +1,40 @@
+name: Build resource pack
+
+on:
+  push:
+    branches: [main]   # замените на master, если у вас такая ветка
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: resourcepack
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Zip
+        run: |
+          test -f pack.mcmeta || { echo "pack.mcmeta не найден в корне"; exit 1; }
+          zip -r -9 "$RUNNER_TEMP/resourcepack.zip" . \
+            -x '.git/*' '.github/*' '.gitignore' '.gitattributes' 'README.md' '*.DS_Store' '*Thumbs.db'
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP"
+          SHA1=$(sha1sum resourcepack.zip | cut -d' ' -f1)
+          NOTES="Коммит: $GITHUB_SHA
+          SHA-1: $SHA1"
+          if gh release view latest -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload latest resourcepack.zip --clobber -R "$GITHUB_REPOSITORY"
+            gh release edit latest --notes "$NOTES" -R "$GITHUB_REPOSITORY"
+          else
+            gh release create latest resourcepack.zip --title "Latest build" --notes "$NOTES" --target "$GITHUB_SHA" -R "$GITHUB_REPOSITORY"
+          fi
